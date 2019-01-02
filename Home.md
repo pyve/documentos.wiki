@@ -1,0 +1,1 @@
+De todos los repositorios de pyve, aparentemente éste es el más adecuado para mantener un wiki para coordinar el establecimiento de asignaciones, relgas, políticas, principios, etc.
