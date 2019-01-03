@@ -10,6 +10,10 @@
 * Página de FB (o grupo)
 * ¿Reddit?
 
+## Cuentas Twitter
+
+- [@PythonVE](https://twitter.com/PythonVE)
+- [@PyConVE](https://twitter.com/PyConVE)
 
 ## Cuenta de correo python venezuela
 
