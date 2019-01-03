@@ -65,22 +65,25 @@ Dueños:
 
 Administradores:
 
-* jgomo3
-* chiguire
-* macagua
-* kadaba
-* nhomar
+- jgomo3
+- chiguire
+- macagua
+- kadaba
+- nhomar
 
 Dueños:
 
-* atmantree
+- atmantree
 
 ## Equipo de trabajo en Keybase
 
 Miembros:
 
-* jgomo3
-* atmantree
-* jackboot7
-* sebasmagri
-* sunno
+- atmantree
+- jackboot7
+- sebasmagri
+- sunno
+
+Dueño:
+
+- jgomo3
