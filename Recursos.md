@@ -13,6 +13,7 @@
 ## Cuentas Twitter
 
 - [@PythonVE](https://twitter.com/PythonVE)
+* Leonardo Caballero(¿?)
 - [@PyConVE](https://twitter.com/PyConVE)
 * Luis Alberto Santana
 * Israel Fermín
