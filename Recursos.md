@@ -66,14 +66,14 @@ Dueños:
 Administradores:
 
 * jgomo3
-* Ciro Duran
-* Leonado Caballero
-* @Kadaba
-* Nhomar G Hernandez
+* chiguire
+* macagua
+* kadaba
+* nhomar
 
 Dueños:
 
-* Carlos Gustavo Ruiz
+* atmantree
 
 ## Equipo de trabajo en Keybase
 
