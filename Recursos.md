@@ -34,13 +34,32 @@ Dueños
 
 ## Cuenta de Github
 
-Colaboradores:
+Miembros:
 
-* jgomo3
+- camilotorresf
+- chachan
+- foursixnine
+- gerardo
+- kkoci
+- mamcode
+- ngodoy
+- olivaresa
+- pyvebot
+- X3MBoy
 
-Administradores?:
+Dueños:
 
-Dueños?:
+- atmantree
+- flaper87
+- hernanramirez
+- iferminm
+- jackboot7
+- jgomo3
+- macagua
+- map0logo
+- nhomar
+- satanas
+- sebasmagri
 
 ## ChatRoom de Telegram
 
