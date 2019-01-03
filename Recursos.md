@@ -38,6 +38,8 @@ Dueños
 
 ## Cuenta de Github
 
+url: https://github.com/pyve/
+
 Miembros:
 
 - camilotorresf
@@ -66,6 +68,8 @@ Dueños:
 - sebasmagri
 
 ## ChatRoom de Telegram
+
+url: https://t.me/python_venezuela
 
 Administradores:
 
