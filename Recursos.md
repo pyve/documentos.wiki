@@ -14,6 +14,8 @@
 
 - [@PythonVE](https://twitter.com/PythonVE)
 - [@PyConVE](https://twitter.com/PyConVE)
+* Luis Alberto Santana
+* Israel Fermín
 
 ## Cuenta de correo python venezuela
 
